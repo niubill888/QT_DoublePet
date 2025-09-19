@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PikachuMainWindow</class>
+ <widget class="QMainWindow" name="PikachuMainWindow">
+  <property name="geometry">
+   <rect>
+    <x>100</x>
+    <y>100</y>
+    <width>200</width>
+    <height>200</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>皮卡丘桌面宠物</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <action name="actionWeather">
+   <property name="text">
+    <string>天气</string>
+   </property>
+  </action>
+  <action name="actionMusic">
+   <property name="text">
+    <string>音乐</string>
+   </property>
+  </action>
+  <action name="actionVideo">
+   <property name="text">
+    <string>视频</string>
+   </property>
+  </action>
+  <action name="actionAlarm">
+   <property name="text">
+    <string>闹钟</string>
+   </property>
+  </action>
+  <addaction name="actionWeather"/>
+  <addaction name="actionMusic"/>
+  <addaction name="actionVideo"/>
+  <addaction name="actionAlarm"/>
+ </widget>
+ <resources>
+  <include location="pikachu.qrc"/>
+ </resources>
+ <connections/>
+</ui>
+    

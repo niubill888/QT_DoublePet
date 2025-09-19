@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/images"/>
+    <qresource prefix="/">
+        <file>gif/1pp.gif</file>
+        <file>gif/2pp.gif</file>
+        <file>gif/3pp.gif</file>
+        <file>gif/1xiaoxinzoulu.gif</file>
+        <file>gif/2xiaoxinyanhua.gif</file>
+        <file>gif/3xiaoxinliugou.gif</file>
+        <file>gif/4xiaoxinbixin.gif</file>
+        <file>gif/5xiaoxinchonglang.gif</file>
+        <file>gif/6xiaoxinliugou.gif</file>
+        <file>gif/4x.gif</file>
+        <file>gif/5x.gif</file>
+        <file>gif/3x.gif</file>
+        <file>pikachu.jpg</file>
+    </qresource>
+</RCC>
